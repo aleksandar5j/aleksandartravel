@@ -4,8 +4,9 @@ Projekat pod nazivom Aleksandar Travel predstavlja web aplikaciju namenjenu turi
 
 
 ## Tehnologije korišćene
-Projekat je radjen u NetBeansu i povezan je sa TomCat-om!
+Projekat je radjen u Apache NetBeansu i povezan je sa TomCat-om!
 
+Work - Apache NetBeans
 - Java  
 - Tomcat
 - Vue 3 
